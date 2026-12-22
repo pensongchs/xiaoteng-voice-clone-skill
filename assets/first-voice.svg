@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="942" viewBox="0 0 800 942">
+  <rect x="0" y="0" width="800" height="942" rx="28" fill="#F3F7FD"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="48" y="70" font-size="39" font-weight="700" fill="#15365F">从连接插件到听见自己</text>
+    <path d="M581 44 V57 M597 32 V69 M613 39 V62 M629 20 V81 M645 29 V72 M661 39 V62 M677 24 V77 M693 35 V66 M709 28 V73 M725 39 V62 M741 45 V56" fill="none" stroke="#265FE3" stroke-linecap="round" stroke-width="8"/>
+<rect x="36" y="102" width="728" height="630" rx="22" fill="#FFFFFF" stroke="#DBE7FC" stroke-width="2"/>
+<line x1="96" y1="165" x2="96" y2="669" stroke="#B6CEFF" stroke-width="5"/>
+<rect x="36" y="755" width="728" height="121" rx="22" fill="#D8F7EF" stroke="#A9E6D8" stroke-width="2"/>
+<polygon points="82,727 110,727 96,745" fill="#188572"/>
+<circle cx="96" cy="165" r="30" fill="#265FE3"/>
+<text x="96" y="176" font-weight="700" font-size="31" text-anchor="middle" fill="#FFFFFF">1</text>
+<text x="157" y="162" font-size="33" font-weight="700" fill="#173764">连接 HeyGen Computer</text>
+<text x="157" y="202" font-size="26" fill="#48617D">登录自己的免费账号，完成插件授权</text>
+<line x1="155" x2="725" y1="227" y2="227" stroke="#E0E8F5" stroke-width="2"/>
+<circle cx="96" cy="291" r="30" fill="#265FE3"/>
+<text x="96" y="302" font-weight="700" font-size="31" text-anchor="middle" fill="#FFFFFF">2</text>
+<text x="157" y="288" font-size="33" font-weight="700" fill="#173764">安装「小滕声音克隆skill」</text>
+<text x="157" y="328" font-size="26" fill="#48617D">复制部署指令，发给 Codex</text>
+<line x1="155" x2="725" y1="353" y2="353" stroke="#E0E8F5" stroke-width="2"/>
+<circle cx="96" cy="417" r="30" fill="#265FE3"/>
+<text x="96" y="428" font-weight="700" font-size="31" text-anchor="middle" fill="#FFFFFF">3</text>
+<text x="157" y="414" font-size="33" font-weight="700" fill="#173764">录约 30 秒本人独白</text>
+<text x="157" y="454" font-size="26" fill="#48617D">只录自己说话，不加背景音乐</text>
+<line x1="155" x2="725" y1="479" y2="479" stroke="#E0E8F5" stroke-width="2"/>
+<circle cx="96" cy="543" r="30" fill="#265FE3"/>
+<text x="96" y="554" font-weight="700" font-size="31" text-anchor="middle" fill="#FFFFFF">4</text>
+<text x="157" y="540" font-size="33" font-weight="700" fill="#173764">核对录音，确认授权</text>
+<text x="157" y="580" font-size="26" fill="#48617D">看清选中的文件和用途，再同意上传</text>
+<line x1="155" x2="725" y1="605" y2="605" stroke="#E0E8F5" stroke-width="2"/>
+<circle cx="96" cy="669" r="30" fill="#265FE3"/>
+<text x="96" y="680" font-weight="700" font-size="31" text-anchor="middle" fill="#FFFFFF">5</text>
+<text x="157" y="666" font-size="33" font-weight="700" fill="#173764">创建音色，等到「已可用」</text>
+<text x="157" y="706" font-size="26" fill="#48617D">看到“处理中”时，不要重复提交</text>
+<circle cx="96" cy="815" r="30" fill="#00856C"/>
+<text x="96" y="826" font-weight="700" font-size="31" text-anchor="middle" fill="#FFFFFF">6</text>
+<text x="157" y="812" font-size="33" font-weight="700" fill="#056454">发一句新文案，保存 WAV 试听</text>
+<text x="157" y="852" font-size="26" fill="#48617D">听听语气、停顿和尾音像不像自己</text>
+<text x="400" y="920" text-anchor="middle" fill="#415F84" font-size="25">仅供本人私人试听 · 遇到付费提示就停下</text>
+</g></svg>
